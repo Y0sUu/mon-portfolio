@@ -1,149 +1,91 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Me Contacter | Taif Youssef</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Taif Youssef</title>
+<meta name="description" content="Contactez Taif Youssef, designer graphique disponible pour un stage.">
+<meta property="og:title" content="Contact — Taif Youssef">
+<meta property="og:description" content="Contactez Taif Youssef, designer graphique disponible pour un stage.">
+<meta property="og:image" content="https://y0suu.github.io/mon-portfolio/img/urban-1.jpg">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230a0a0a'/%3E%3Ctext x='50' y='76' font-family='Impact,sans-serif' font-size='72' text-anchor='middle' fill='%23e5321b'%3ET%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <div class="background-container">
-        <div class="gradient-orb"></div>
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand">Taif<span>.</span>design</a>
+    <span class="status mono">Disponible pour un stage</span>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="projets.html">Projets</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <button class="menu-btn" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<main>
+  <section class="p-hero">
+    <div class="wrap">
+      <p class="mono red" style="margin-bottom:1.5rem">Disponible pour un stage</p>
+      <h1 class="p-title">Parlons de votre <span class="serif">vision.</span></h1>
     </div>
-
-<nav class="glass-nav">
-    <div class="logo"><a href="index.html">Taif<span>.design</span></a></div>
-    
-    <div class="hamburger">
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
+  </section>
+  <section class="wrap contact">
+    <div class="contact-info reveal">
+      <p class="hero-lead">Un projet en tête ou un profil créatif à intégrer dans votre équipe&nbsp;? N'hésitez pas à m'écrire.</p>
+      <dl>
+        <div><dt class="mono">E-mail</dt><dd><a href="mailto:YOUSSEF.TAIF@iut-tarbes.fr">YOUSSEF.TAIF@iut-tarbes.fr</a></dd></div>
+        <div><dt class="mono">Localisation</dt><dd>Tarbes, France — mobile</dd></div>
+        <div><dt class="mono">LinkedIn</dt><dd><a href="https://www.linkedin.com/in/youssef-taif/" target="_blank" rel="noopener">youssef-taif ↗</a></dd></div>
+        <div><dt class="mono">CV</dt><dd><a href="img/cv.pdf" target="_blank" rel="noopener">Télécharger (PDF) ↓</a></dd></div>
+      </dl>
     </div>
-
-    <ul class="nav-links">
+    <form class="form reveal" action="https://formspree.io/f/mpwvewqd" method="POST">
+      <div class="row">
+        <div class="field"><label class="mono" for="name">Nom complet</label><input type="text" id="name" name="name" placeholder="Jean Dupont" autocomplete="name" required></div>
+        <div class="field"><label class="mono" for="company">Entreprise (optionnel)</label><input type="text" id="company" name="company" placeholder="Agence X" autocomplete="organization"></div>
+      </div>
+      <div class="field"><label class="mono" for="email">Adresse e-mail</label><input type="email" id="email" name="email" placeholder="jean@exemple.com" autocomplete="email" required></div>
+      <div class="field"><label class="mono" for="message">Votre message</label><textarea id="message" name="message" placeholder="Bonjour Youssef, j'aimerais discuter de…" required></textarea></div>
+      <button type="submit" class="btn btn-ink">Envoyer le message <span class="arr">→</span></button>
+    </form>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <div class="footer-brand">Taif<span>.</span>design</div>
+      <p style="color:var(--ink-2); margin-top:.5rem;">Designer graphique &amp; créatif visuel — Tarbes, France.</p>
+    </div>
+    <div>
+      <h4>Menu</h4>
+      <ul>
         <li><a href="index.html">Accueil</a></li>
-        <li><a href="projets.html">Projets</a></li> <li><a href="contact.html" class="btn-contact">Me Contacter</a></li>
-    </ul>
-</nav>
-
-    <section class="full-screen contact-page-section">
-        <div class="glass-card contact-wrapper">
-            
-            <div class="contact-info-side">
-                <span class="badge">Disponible pour un stage</span>
-                <h1>Parlons de votre <br><span class="text-gradient">vision.</span></h1>
-                <p class="contact-desc">
-                    Vous avez un projet en tête ou vous cherchez un profil créatif pour rejoindre votre équipe ? N'hésitez pas à m'écrire.
-                </p>
-
-                <div class="direct-contact">
-                    <div class="dc-item">
-                        <span class="label">Email</span>
-                        <a href="mailto:ton.email@gmail.com" class="value">YOUSSEF.TAIF@iut-tarbes.fr</a>
-                    </div>
-                    <div class="dc-item">
-                        <span class="label">Localisation</span>
-                        <span class="value">Tarbes, France (Mobile)</span>
-                    </div>
-                    <div class="dc-item">
-                        <span class="label">Social</span>
-                        <div class="social-icons-row">
-                            <a href="https://www.linkedin.com/in/youssef-taif/" target="_blank">LinkedIn</a>
-                            <a href="https://padlet.com/yousseftaif11/bilan-des-sae-empw4psaw6zmbr99" target="_blank">Padlet</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="contact-form-side">
-                <form action="https://formspree.io/f/mpwvewqd" method="POST">
-                    
-                    <div class="input-row">
-                        <div class="form-group">
-                            <label for="name">Nom complet</label>
-                            <input type="text" id="name" name="name" class="glass-input" placeholder="Jean Dupont" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="company">Entreprise (Optionnel)</label>
-                            <input type="text" id="company" name="company" class="glass-input" placeholder="Agence X">
-                        </div>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="email">Adresse Email</label>
-                        <input type="email" id="email" name="email" class="glass-input" placeholder="jean@exemple.com" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="message">Votre Message</label>
-                        <textarea id="message" name="message" class="glass-input" placeholder="Bonjour Taif, j'aimerais discuter..." required></textarea>
-                    </div>
-
-                    <button type="submit" class="btn btn-primary submit-btn">Envoyer le message &rarr;</button>
-                </form>
-            </div>
-
-        </div>
-    </section>
-
-<footer class="clean-footer">
-    <div class="footer-container">
-        
-        <div class="footer-brand">
-            <div class="footer-logo">Taif<span>.design</span></div>
-            <p class="footer-desc">Designer Graphique & Créatif Visuel.</p>
-            <a href="mailto:ton.email@gmail.com" class="btn-email">YOUSSEF.TAIF@iut-tarbes.fr <span class="arrow">&rarr;</span></a>
-        </div>
-
-        <div class="footer-links">
-            <h4>Menu</h4>
-            <ul>
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="projets.html">Projets</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </div>
-
-        <div class="footer-links">
-            <h4>Réseaux</h4>
-            <ul>
-                <li><a href="https://www.linkedin.com/in/youssef-taif/" target="_blank">LinkedIn</a></li>
-                <li><a href="https://padlet.com/yousseftaif11/bilan-des-sae-empw4psaw6zmbr99" target="_blank">Padlet</a></li>
-            </ul>
-        </div>
-
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="img/cv.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
+      </ul>
     </div>
-
-    <div class="footer-bottom">
-        <div class="copyright-block">
-            <p>&copy; 2025 Taif Youssef.</p>
-            <a href="mentions-legales.html" class="legal-link">Mentions Légales</a>
-        </div>
-        <p class="credits">Design & Code by me</p>
+    <div>
+      <h4>Réseaux</h4>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/youssef-taif/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+        <li><a href="https://youssef-taif.itch.io/" target="_blank" rel="noopener">Itch.io ↗</a></li>
+        <li><a href="https://padlet.com/yousseftaif11/bilan-des-sae-empw4psaw6zmbr99" target="_blank" rel="noopener">Padlet ↗</a></li>
+      </ul>
     </div>
+    <div class="footer-bottom mono">
+      <span>© <span data-year>2026</span> Taif Youssef</span>
+      <a href="mentions-legales.html">Mentions légales</a>
+      <span>Design &amp; code par moi</span>
+    </div>
+  </div>
 </footer>
-
-<script>
-    // Sélectionne les éléments
-    const hamburger = document.querySelector(".hamburger");
-    const navMenu = document.querySelector(".nav-links");
-
-    // Ajoute un écouteur d'événement au clic
-    hamburger.addEventListener("click", () => {
-        // Bascule la classe 'active' sur le bouton et le menu
-        hamburger.classList.toggle("active");
-        navMenu.classList.toggle("active");
-    });
-
-    // Ferme le menu quand on clique sur un lien
-    document.querySelectorAll(".nav-links a").forEach(n => n.addEventListener("click", () => {
-        hamburger.classList.remove("active");
-        navMenu.classList.remove("active");
-    }));
-</script>
+<script src="main.js"></script>
 </body>
 </html>
-
-

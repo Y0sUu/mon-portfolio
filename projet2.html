@@ -1,166 +1,121 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Affiches Interactives - Taif Youssef</title>
-    <meta name="description" content="Découverte du design interactif : présentation d'une affiche personnelle (thème libre) et d'une réalisation SAE en équipe de 4, mêlant graphisme et code créatif.">
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Affiches interactives — Taif Youssef</title>
+<meta name="description" content="Affiches interactives CinéZiq et Faker : design graphique animé en p5.js par Taif Youssef.">
+<meta property="og:title" content="Affiches interactives — Taif Youssef">
+<meta property="og:description" content="Affiches interactives CinéZiq et Faker : design graphique animé en p5.js par Taif Youssef.">
+<meta property="og:image" content="https://y0suu.github.io/mon-portfolio/img/faker-1.jpg">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230a0a0a'/%3E%3Ctext x='50' y='76' font-family='Impact,sans-serif' font-size='72' text-anchor='middle' fill='%23e5321b'%3ET%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <div class="background-container">
-        <div class="gradient-orb"></div>
-    </div>
-
-    <nav class="glass-nav">
-        <div class="logo"><a href="index.html">Taif<span>.design</span></a></div>
-        
-        <div class="hamburger">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-        </div>
-    
-        <ul class="nav-links">
-            <li><a href="index.html">Accueil</a></li>
-            <li><a href="projets.html">Projets</a></li> <li><a href="contact.html" class="btn-contact">Me Contacter</a></li>
-        </ul>
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand">Taif<span>.</span>design</a>
+    <span class="status mono">Disponible pour un stage</span>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="projets.html" aria-current="page">Projets</a>
+      <a href="contact.html">Contact</a>
     </nav>
+    <button class="menu-btn" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<main>
+  <section class="p-hero">
+    <div class="wrap">
+      <nav class="p-crumb mono" aria-label="Fil d'Ariane"><a href="projets.html">Projets</a><span>/</span><span>02</span><span>/</span><span class="red">Motion · Creative coding</span></nav>
+      <h1 class="p-title">Affiches <span class="serif">interactives</span></h1>
+      <dl class="p-meta">
+        <div><dt class="mono">Type</dt><dd>Web &amp; print</dd></div>
+        <div><dt class="mono">Date</dt><dd>2ᵉ année MMI</dd></div>
+        <div><dt class="mono">Rôle</dt><dd>Designer &amp; développeur</dd></div>
+        <div><dt class="mono">Outils</dt><dd>Photoshop · p5.js</dd></div>
+      </dl>
+    </div>
+  </section>
 
-    <header class="project-header">
-        <span class="badge">Motion & Code</span>
-        <h1 style="font-size: 3.5rem; margin: 1rem 0;">Affiches Interactives</h1>
-        <div class="project-infos">
-            <span>Type : Web & Print</span>
-            <span>Date : 2éme Année</span>
-            <span>Rôle : Designer & Développeur</span>
-        </div>
-    </header>
-
-    <section style="padding: 0 10% 6rem 10%;">
-        
-        <div class="glass-card" style="padding: 4rem; border-radius: 20px;">
-            <div class="project-body">
-                
-                <p class="intro-text" style="font-size: 1.2rem; color: #fff; margin-bottom: 3rem;">
-                    Ce projet explore la frontière entre le design graphique statique et l'animation web. 
-                    À travers deux exercices distincts, j'ai cherché à donner vie à l'image par le code.
-                </p>
-
-                <hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 3rem 0;">
-
-                <div class="project-block">
-                    <span class="badge" style="background: rgba(247, 37, 133, 0.2); color: #f72585;">Projet SAE • Équipe de 4</span>
-                    <h2 style="margin-top: 1rem;">1. Festival CinéZiq</h2>
-                    
-                    <p>
-                        <strong>Le Contexte :</strong> Réalisation de l'identité visuelle d'un festival local mêlant cinéma et musique.
-                        L'affiche finale prend vie sur le web grâce à des animations numériques.
-                    </p>
-                    <p>
-                        <strong>Mon Rôle :</strong> Direction Artistique et Illustration.
-                    </p>
-                    
-                    <div style="margin-top: 2rem;">
-                        <p class="click-hint">👇 Cliquez sur l'image pour voir la version interactive sur Itch.io</p>
-                        
-                        <a href="https://ellandeee.itch.io/cineziq-affiche-interactive" target="_blank" class="img-link-wrapper">
-                            <img src="img prj/Cineziq.jpg" alt="Affiche CinéZiq" class="interactive-img">
-                            <div class="overlay-play">Tester l'interactivité &rarr;</div>
-                        </a>
-                    </div>
-                </div>
-
-                <hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 4rem 0;">
-
-                <div class="project-block">
-                    <span class="badge" style="background: rgba(123, 44, 191, 0.2); color: #b352ff;">Projet Entraînement • Duo</span>
-                    <h2 style="margin-top: 1rem;">2.Faker (League of Legends)</h2>
-                    
-                    <p>
-                        <strong>Le Concept :</strong> Créer une affiche sur <em>Faker</em>, légende de LoL, qui s'anime au survol de la souris. L'objectif était de retranscrire la dynamique du jeu à travers le code.
-                    </p>
-                    <p>
-                        <strong>La Technique :</strong> Design graphique réalisé sur Photoshop, puis développement en <strong>Creative Coding</strong> avec la bibliothèque JavaScript <strong>p5.js</strong>.
-                        Cela m'a permis de créer des interactions fluides et des animations génératives impossibles à faire en simple CSS.
-                    </p>
-
-                    <div style="margin-top: 2rem;">
-                         <p class="click-hint">👇 Cliquez sur l'image pour voir la version interactive sur Itch.io</p>
-
-                        <a href="https://youssef-taif.itch.io/t1-faker" target="_blank" class="img-link-wrapper">
-                            <img src="img prj/faker 1.jpg" alt="Design Faker" class="interactive-img">
-                            <div class="overlay-play">Tester l'interactivité &rarr;</div>
-                        </a>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-
-        <div style="text-align:center; margin-top:4rem;">
-            <a href="projets.html" class="btn btn-outline">← Retour aux projets</a>
-        </div>
+  <div class="wrap">
+    <section class="p-block reveal">
+      <h2><span class="mono">Intro</span>Du statique à l'animé</h2>
+      <div class="p-body">
+        <p class="lead">Ce projet explore la frontière entre le design graphique statique et l'animation web.</p>
+        <p>À travers deux exercices distincts, j'ai cherché à donner vie à l'image par le code.</p>
+      </div>
     </section>
-
-<footer class="clean-footer">
-    <div class="footer-container">
-        
-        <div class="footer-brand">
-            <div class="footer-logo">Taif<span>.design</span></div>
-            <p class="footer-desc">Designer Graphique & Créatif Visuel.</p>
-            <a href="mailto:ton.email@gmail.com" class="btn-email">YOUSSEF.TAIF@iut-tarbes.fr <span class="arrow">&rarr;</span></a>
+    <section class="poster reveal">
+      <a href="https://ellandeee.itch.io/cineziq-affiche-interactive" target="_blank" rel="noopener" class="poster-media" aria-label="Affiche du festival CinéZiq — version interactive sur Itch.io">
+        <img src="img/cineziq.jpg" alt="Affiche du festival CinéZiq" loading="lazy">
+        <span class="play mono"><span>Tester l'interactivité</span><span>↗</span></span>
+      </a>
+      <div>
+        <span class="tag mono">Projet SAE · Équipe de 4</span>
+        <h2>Festival CinéZiq</h2>
+        <div class="p-body">
+          <p><strong>Le contexte :</strong> réalisation de l'identité visuelle d'un festival local mêlant cinéma et musique. L'affiche finale prend vie sur le web grâce à des animations numériques.</p>
+          <p><strong>Mon rôle :</strong> direction artistique et illustration.</p>
+          <p style="margin-top:1.5rem"><a href="https://ellandeee.itch.io/cineziq-affiche-interactive" target="_blank" rel="noopener" class="link-u">Voir sur Itch.io ↗</a></p>
         </div>
-
-        <div class="footer-links">
-            <h4>Menu</h4>
-            <ul>
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="projets.html">Projets</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+      </div>
+    </section>
+    <section class="poster reveal">
+      <a href="https://youssef-taif.itch.io/t1-faker" target="_blank" rel="noopener" class="poster-media" aria-label="Affiche Faker — version interactive sur Itch.io">
+        <img src="img/faker-1.jpg" alt="Affiche Faker" loading="lazy">
+        <span class="play mono"><span>Tester l'interactivité</span><span>↗</span></span>
+      </a>
+      <div>
+        <span class="tag mono">Entraînement · Duo</span>
+        <h2>Faker — League of Legends</h2>
+        <div class="p-body">
+          <p><strong>Le concept :</strong> créer une affiche sur <em>Faker</em>, légende de LoL, qui s'anime au survol de la souris pour retranscrire la dynamique du jeu.</p>
+          <p><strong>La technique :</strong> design réalisé sur Photoshop, puis développé en <strong>creative coding</strong> avec la bibliothèque JavaScript <strong>p5.js</strong>, pour des interactions fluides et des animations génératives impossibles en simple CSS.</p>
+          <p style="margin-top:1.5rem"><a href="https://youssef-taif.itch.io/t1-faker" target="_blank" rel="noopener" class="link-u">Voir sur Itch.io ↗</a></p>
         </div>
-
-        <div class="footer-links">
-            <h4>Réseaux</h4>
-            <ul>
-                <li><a href="https://www.linkedin.com/in/youssef-taif/" target="_blank">LinkedIn</a></li>
-                <li><a href="https://padlet.com/yousseftaif11/bilan-des-sae-empw4psaw6zmbr99" target="_blank">Padlet</a></li>
-            </ul>
-        </div>
-
+      </div>
+    </section>
+    <a href="projet3.html" class="p-next">
+      <span class="mono">Projet suivant — 03</span>
+      <h2><span>Univers champignons</span><span>→</span></h2>
+    </a>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <div class="footer-brand">Taif<span>.</span>design</div>
+      <p style="color:var(--ink-2); margin-top:.5rem;">Designer graphique &amp; créatif visuel — Tarbes, France.</p>
     </div>
-
-    <div class="footer-bottom">
-        <div class="copyright-block">
-            <p>&copy; 2025 Taif Youssef.</p>
-            <a href="mentions-legales.html" class="legal-link">Mentions Légales</a>
-        </div>
-        <p class="credits">Design & Code by me</p>
+    <div>
+      <h4>Menu</h4>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="img/cv.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
+      </ul>
     </div>
+    <div>
+      <h4>Réseaux</h4>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/youssef-taif/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+        <li><a href="https://youssef-taif.itch.io/" target="_blank" rel="noopener">Itch.io ↗</a></li>
+        <li><a href="https://padlet.com/yousseftaif11/bilan-des-sae-empw4psaw6zmbr99" target="_blank" rel="noopener">Padlet ↗</a></li>
+      </ul>
+    </div>
+    <div class="footer-bottom mono">
+      <span>© <span data-year>2026</span> Taif Youssef</span>
+      <a href="mentions-legales.html">Mentions légales</a>
+      <span>Design &amp; code par moi</span>
+    </div>
+  </div>
 </footer>
-
-<script>
-    // Sélectionne les éléments
-    const hamburger = document.querySelector(".hamburger");
-    const navMenu = document.querySelector(".nav-links");
-
-    // Ajoute un écouteur d'événement au clic
-    hamburger.addEventListener("click", () => {
-        // Bascule la classe 'active' sur le bouton et le menu
-        hamburger.classList.toggle("active");
-        navMenu.classList.toggle("active");
-    });
-
-    // Ferme le menu quand on clique sur un lien
-    document.querySelectorAll(".nav-links a").forEach(n => n.addEventListener("click", () => {
-        hamburger.classList.remove("active");
-        navMenu.classList.remove("active");
-    }));
-</script>
+<script src="main.js"></script>
 </body>
 </html>
-
-
