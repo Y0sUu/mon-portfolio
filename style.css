@@ -409,3 +409,16 @@ button.dc-item { text-align: left; width: 100%; }
   .filters button.on { background: var(--grad); }
 }
 @media (hover: none) { .spot { display: none; } }
+
+/* Affiche + texte côte à côte (pages 1 jour 1 affiche, campagne…) */
+.poster .gallery { display: block; margin: 0; }
+.poster .gallery figure { grid-column: auto; }
+.poster.day:nth-of-type(even) { grid-template-columns: 1fr minmax(220px, 340px); }
+.poster.day:nth-of-type(even) > .gallery { order: 2; }
+.gallery.contain figure { background: #fff; }
+.gallery.contain img { object-fit: contain; }
+@media (max-width: 900px) {
+  .poster.day:nth-of-type(even) { grid-template-columns: 1fr; }
+  .poster.day:nth-of-type(even) > .gallery { order: 0; }
+  .poster .gallery { max-width: 380px; }
+}

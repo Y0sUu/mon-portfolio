@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <div class="aurora" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div></div>
@@ -36,7 +36,7 @@
 <main>
   <section class="page-hero">
     <div class="wrap">
-      <p class="eyebrow mono fade-in">Portfolio · 04 projets</p>
+      <p class="eyebrow mono fade-in">Portfolio · 08 projets</p>
       <h1 class="page-title"><span class="word"><span style="animation-delay:0.15s">Mes</span></span> <span class="word"><span style="animation-delay:.23s" class="text-gradient">créations</span></span></h1>
       <p class="page-lead fade-in" style="animation-delay:.4s">Exploration visuelle, technique et créative — de l'appareil photo au code.</p>
     </div>
@@ -45,27 +45,72 @@
     <div class="filters fade-in" style="animation-delay:.55s" role="group" aria-label="Filtrer les projets">
       <span class="f-ind" aria-hidden="true"></span>
       <button class="on" data-filter="all">Tout</button>
+      <button data-filter="affiche">Affiches</button>
+      <button data-filter="print">Print &amp; typo</button>
       <button data-filter="photo">Photo &amp; vidéo</button>
       <button data-filter="motion">Motion &amp; code</button>
       <button data-filter="illu">Illustration</button>
-      <button data-filter="retouche">Retouche</button>
     </div>
     <div class="projects-grid" data-stagger>
-      <a href="projet1.html" class="glass-card glow project" data-tilt data-cat="photo">
+      <a href="1-jour-1-affiche.html" class="glass-card glow project" data-tilt data-cat="affiche">
         <div class="img-container">
-          <img src="img/urban-1.jpg" alt="Urbanbootcamp" loading="lazy">
+          <img src="img/1j1a-j3.jpg" alt="1 jour 1 affiche" loading="lazy">
           <span class="num mono">01</span>
           <span class="open" aria-hidden="true">↗</span>
         </div>
         <div class="project-content">
-          <h3>Urbanbootcamp</h3>
-          <div class="tags"><span>Photographie</span><span>Vidéo</span></div>
+          <h3>1 jour 1 affiche</h3>
+          <div class="tags"><span>Affiches</span><span>Actu</span></div>
         </div>
       </a>
-      <a href="projet2.html" class="glass-card glow project" data-tilt data-cat="motion">
+      <a href="memento.html" class="glass-card glow project" data-tilt data-cat="affiche">
+        <div class="img-container">
+          <img src="img/memento.jpg" alt="Memento" loading="lazy">
+          <span class="num mono">02</span>
+          <span class="open" aria-hidden="true">↗</span>
+        </div>
+        <div class="project-content">
+          <h3>Memento</h3>
+          <div class="tags"><span>Affiche de film</span><span>Photoshop</span></div>
+        </div>
+      </a>
+      <a href="campagne-prevention.html" class="glass-card glow project" data-tilt data-cat="affiche">
+        <div class="img-container">
+          <img src="img/pub-affiche.jpg" alt="Quand tu joues tout" loading="lazy">
+          <span class="num mono">03</span>
+          <span class="open" aria-hidden="true">↗</span>
+        </div>
+        <div class="project-content">
+          <h3>Quand tu joues tout</h3>
+          <div class="tags"><span>Campagne</span><span>Affiche</span></div>
+        </div>
+      </a>
+      <a href="serigraphie.html" class="glass-card glow project" data-tilt data-cat="print illu">
+        <div class="img-container">
+          <img src="img/seri-samourai.jpg" alt="Sérigraphie" loading="lazy">
+          <span class="num mono">04</span>
+          <span class="open" aria-hidden="true">↗</span>
+        </div>
+        <div class="project-content">
+          <h3>Sérigraphie</h3>
+          <div class="tags"><span>Print</span><span>Sérigraphie</span></div>
+        </div>
+      </a>
+      <a href="heart-of-darkness.html" class="glass-card glow project" data-tilt data-cat="print">
+        <div class="img-container">
+          <img src="img/hod.jpg" alt="Heart of Darkness" loading="lazy">
+          <span class="num mono">05</span>
+          <span class="open" aria-hidden="true">↗</span>
+        </div>
+        <div class="project-content">
+          <h3>Heart of Darkness</h3>
+          <div class="tags"><span>Typographie</span></div>
+        </div>
+      </a>
+      <a href="projet2.html" class="glass-card glow project" data-tilt data-cat="motion affiche">
         <div class="img-container">
           <img src="img/cineziq.jpg" alt="Affiches interactives" loading="lazy">
-          <span class="num mono">02</span>
+          <span class="num mono">06</span>
           <span class="open" aria-hidden="true">↗</span>
         </div>
         <div class="project-content">
@@ -73,26 +118,26 @@
           <div class="tags"><span>Motion</span><span>p5.js</span></div>
         </div>
       </a>
+      <a href="projet1.html" class="glass-card glow project" data-tilt data-cat="photo">
+        <div class="img-container">
+          <img src="img/urban-1.jpg" alt="Urbanbootcamp" loading="lazy">
+          <span class="num mono">07</span>
+          <span class="open" aria-hidden="true">↗</span>
+        </div>
+        <div class="project-content">
+          <h3>Urbanbootcamp</h3>
+          <div class="tags"><span>Photographie</span><span>Vidéo</span></div>
+        </div>
+      </a>
       <a href="projet3.html" class="glass-card glow project" data-tilt data-cat="illu">
         <div class="img-container">
           <img src="img/champi.jpg" alt="Univers champignons" loading="lazy">
-          <span class="num mono">03</span>
+          <span class="num mono">08</span>
           <span class="open" aria-hidden="true">↗</span>
         </div>
         <div class="project-content">
           <h3>Univers champignons</h3>
           <div class="tags"><span>Illustrator</span></div>
-        </div>
-      </a>
-      <a href="projet4.html" class="glass-card glow project" data-tilt data-cat="retouche">
-        <div class="img-container">
-          <img src="img/batman.jpg" alt="Compositions digitales" loading="lazy">
-          <span class="num mono">04</span>
-          <span class="open" aria-hidden="true">↗</span>
-        </div>
-        <div class="project-content">
-          <h3>Compositions digitales</h3>
-          <div class="tags"><span>Photoshop</span></div>
         </div>
       </a>
     </div>
@@ -130,6 +175,6 @@
   <div class="footer-big" aria-hidden="true">TAIF.DESIGN</div>
 </footer>
 <button class="to-top" aria-label="Revenir en haut">↑</button>
-<script src="main.js?v=3"></script>
+<script src="main.js?v=4"></script>
 </body>
 </html>
